@@ -7,11 +7,11 @@ No Aplica
 # 1.3 Audiencia Prevista
 Este proyecto está diseñado para distintos perfiles dentro del ámbito de la salud y la educación médica. Cada grupo tiene necesidades particulares, y la plataforma busca satisfacerlas mediante funcionalidades específicas.
 
-Perfiles de Usuarios
+### Perfiles de Usuarios
 -Estudiantes de medicina y áreas afines
 Necesidad: Acceder a contenido educativo complementario.
 
-Uso de la plataforma:
+### Uso de la plataforma:
 
 Escuchar podcasts organizados por categorías para reforzar conocimientos.
 
@@ -24,7 +24,7 @@ Inscribirse en cursos certificados para mejorar su formación.
 - Profesionales de la salud (médicos, enfermeros, etc.)
 Necesidad: Actualizarse en tendencias médicas y capacitación continua.
 
-Uso de la plataforma:
+### Uso de la plataforma:
 
 Tomar cursos con certificación digital para fortalecer competencias.
 
@@ -37,7 +37,7 @@ Asistir a webinars y conferencias anunciadas en el calendario de eventos.
 - Docentes e investigadores
 Necesidad: Compartir conocimiento y publicar investigaciones.
 
-Uso de la plataforma:
+### Uso de la plataforma:
 
 Publicar artículos científicos y de opinión en el blog.
 
@@ -48,7 +48,7 @@ Crear y administrar cursos con certificación para estudiantes.
 - Administradores académicos
 Necesidad: Gestionar la plataforma y coordinar eventos.
 
-Uso de la plataforma:
+### Uso de la plataforma:
 
 Administrar el calendario de eventos (webinars, conferencias, talleres).
 
@@ -60,7 +60,7 @@ Supervisar el contenido publicado en foros y blogs.
 # 1.4 Alcance 
 El alcance del proyecto CLINICAST UCC define los límites y funcionalidades que tendrá la plataforma, estableciendo lo que se incluirá en el desarrollo y lo que quedará fuera. Esto garantiza que todos los involucrados tengan una visión clara del producto final.
 
-4.1 Funcionalidades Principales
+### 4.1 Funcionalidades Principales
 CLINICAST UCC contará con las siguientes funciones clave:
 
 Acceso a podcasts: Los usuarios podrán escuchar episodios organizados por categorías, filtrando según sus intereses.
@@ -77,7 +77,7 @@ Calendario de eventos: Los administradores podrán publicar conferencias, webina
 
 Gestión de usuarios: Se incluirán perfiles personalizados con roles diferenciados (estudiante, profesional, docente, administrador).
 
-4.2 Restricciones y Suposiciones
+### 4.2 Restricciones y Suposiciones
 Para mantener un desarrollo eficiente y alineado con los objetivos del proyecto, se establecen ciertas restricciones y suposiciones:
 
 Restricciones
@@ -95,7 +95,7 @@ Los docentes e investigadores estarán dispuestos a generar y compartir contenid
 La plataforma se actualizará periódicamente para mejorar la experiencia del usuario y la seguridad.
 
 Importancia de definir el alcance
-Definir el alcance permite:
+### Definir el alcance permite:
 
 Evitar confusión sobre lo que se incluirá en el producto final.
 
@@ -103,7 +103,7 @@ Establecer prioridades en el desarrollo, asegurando que las funciones esenciales
 
 Optimizar recursos y tiempos de desarrollo, evitando desviaciones del proyecto.
 
-Beneficios
+### Beneficios
 Centralización del contenido en un solo espacio educativo.
 
 Mejora en la accesibilidad al aprendizaje mediante podcasts y artículos.
@@ -118,4 +118,5 @@ Escalabilidad para futuras integraciones y modelos de negocio.
 
 # 1.5 Referencias
 template SRS
+
 essencial scrum
