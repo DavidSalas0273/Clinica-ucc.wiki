@@ -60,7 +60,7 @@ Supervisar el contenido publicado en foros y blogs.
 # 1.4 Alcance 
 El alcance del proyecto CLINICAST UCC define los límites y funcionalidades que tendrá la plataforma, estableciendo lo que se incluirá en el desarrollo y lo que quedará fuera. Esto garantiza que todos los involucrados tengan una visión clara del producto final.
 
-3.1 Funcionalidades Principales
+4.1 Funcionalidades Principales
 CLINICAST UCC contará con las siguientes funciones clave:
 
 Acceso a podcasts: Los usuarios podrán escuchar episodios organizados por categorías, filtrando según sus intereses.
@@ -77,7 +77,7 @@ Calendario de eventos: Los administradores podrán publicar conferencias, webina
 
 Gestión de usuarios: Se incluirán perfiles personalizados con roles diferenciados (estudiante, profesional, docente, administrador).
 
-3.2 Restricciones y Suposiciones
+4.2 Restricciones y Suposiciones
 Para mantener un desarrollo eficiente y alineado con los objetivos del proyecto, se establecen ciertas restricciones y suposiciones:
 
 Restricciones
@@ -116,6 +116,6 @@ Optimización del tiempo con un diseño intuitivo y navegación eficiente.
 
 Escalabilidad para futuras integraciones y modelos de negocio.
 
-1.5 Referencias
+# 1.5 Referencias
 template SRS
 essencial scrum
